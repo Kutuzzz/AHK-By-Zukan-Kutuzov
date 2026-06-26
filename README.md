@@ -1,3 +1,6 @@
+![Version](https://img.shields.io/badge/version-1.1.0-orange)
+![MoonLoader](https://img.shields.io/badge/MoonLoader-0.26+-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
 # AHK by Kutuzov
 
 > MoonLoader-скрипт для автоматического распознавания и ввода капчи на **Arizona RP** (SA:MP).  
