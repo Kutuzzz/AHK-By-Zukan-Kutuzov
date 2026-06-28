@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Banner">
+</p>
+
 ![Version](https://img.shields.io/badge/version-1.1.0-orange)
 ![MoonLoader](https://img.shields.io/badge/MoonLoader-0.26+-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
